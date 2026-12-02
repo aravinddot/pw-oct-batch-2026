@@ -2,8 +2,10 @@ import { test, expect } from '@playwright/test'
 
 test.describe('sandbox basic tests', async() => {
 
-
+// only, skip, fixme, fail, slow
     test('Basic Element Handling', async({ page }) => {
+
+        test.slow()
         // browser launch -> context window -> page
         await page.goto('https://playwright-mastery-academy-app.vercel.app/practice/sandbox-basic')
 
