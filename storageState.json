@@ -1,0 +1,15 @@
+{
+  "cookies": [
+    {
+      "name": ".AspNetCore.Identity.Application",
+      "value": "CfDJ8HT-eorXQg5KopP_u6cNW1DGyJJBwYJ-Z0xhaHYbFMf8wsBAHqs4P4z_ThhJM8tTHS1eANRktg64CIW8hkcf61NmiayikpU014erh-bJvqecnVDN0b7n4rLMYV6cfXQQ1SdWOTpW1frL2qAvql2vOXczpFCLzY1KHlvDTBei4fJC0mmWYDbTrxJV_kyIw16_EBmPUFdaCT2pX1p_qzAohMBFL-Ok7rtQaPRTYCiDsrxSCPfD0gGxGrrGQJUK-3DH3_pjfstPqYaCl06RWeAOgYBVj6Ag3-uMr0qmVqPbWDZwzd5X8YVY3zEdlJm8MYGJP0a5SC0pRqRzdDGe5DL-oiw5jIV5WbAFVQe2n0GJ9s9yWUe4x3GXR4FcQQfgaH8D7uNQdUxVElZx17lczScPhse79fccmL8kNDB8yJENjBGVudH2hDxOIQzmDvIIuYGhtGNVkiEZhZg1bhEZCOstmT9HySPpQ7VKjZKkkxUhaLFaVxn58ARVgCV8zvSaOBNUXInkDDX7sd18hchC58G1Vxphfoh2iAXBoG8lliAFakQUvwbt36oZEKzzC10AJoHTaY15m1Q-0Q1Q_3mP0IuediTd9dhZx56qnnIfP5BiI-aQDgy24c8N7B4TDugl-2dvLwFFoBlUWwY4OlvqfPjIYljOd5q0ygYfQjK4_3X2y03CGSDF-9OMxX_fHHAiE8w3iedHK2QghXSCzNLF5qr_2hcFdxwiOcev2G8U7gSahwUdFY0dYWc4z6kz_jtdK1FQ6L7JInUQpdlCdd9OEn0oLxREDQQUwwp1MozcL2W1jKoAWixabESMGWt1ZmJna3Sr_MCKSRUXm0aGArPCMLweWoNw5KoJJBy16tmZhNHgsXGTRWkk3kIHsrAxgWjAxABRWRanlp8SlRyzjcP-H_iHLjo",
+      "domain": "testcms.reco-claims.ca",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": []
+}
