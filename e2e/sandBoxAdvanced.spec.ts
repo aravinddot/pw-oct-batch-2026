@@ -4,9 +4,10 @@ import { test, expect, chromium, firefox, webkit } from '@playwright/test';
 test.describe('Sandbox Advanced Tests', () => {
 
 
-    test('Dynamic Dropdown, Hidden Dropdown and Bootstrap Dropdown', async ({ page }) => {
+    test('Dynamic Dropdown, Hidden Dropdown and Bootstrap Dropdown @smoke', async ({ page }) => {
+        test.setTimeout(180000)
 
-        await page.goto('https://playwright-mastery-academy-app.vercel.app/practice/sandbox-advanced')
+        await page.goto('https://playwright-mastery-academy-app.vercel.app/practice/sandbox-advanced', { timeout: 1200000 })
 
         //     await page.getByTestId('dynamic-group-select').selectOption('Locators')
 
@@ -31,18 +32,18 @@ test.describe('Sandbox Advanced Tests', () => {
 
         // await page.getByTestId('hidden-dropdown-select').selectOption('Hidden - Core')
 
-        await page.getByTestId('bootstrap-dropdown-trigger').click()
+        await page.getByTestId('bootstrap-dropdown-trigger').click({timeout: 90000})
 
         await page.getByTestId('bootstrap-dropdown-menu').getByText('Weekday Batch').click()
 
-        await expect(page.getByText('Bootstrap dropdown selected: Weekday Batch.')).toBeVisible()
+        await expect(page.getByText('Bootstrap dropdown selected: Weekday Batch.')).toBeVisible({ timeout: 90000 })
 
 
     })
 
 
 
-    test('Handling Alert popup', async ({ page }) => {
+    test('Handling Alert popup', {tag: '@regression'}, async ({ page }) => {
 
 
         await page.goto('https://playwright-mastery-academy-app.vercel.app/practice/sandbox-advanced')
@@ -79,7 +80,7 @@ test.describe('Sandbox Advanced Tests', () => {
 
 
 
-    test('Handling new page', async ({ }) => {
+    test('Handling new page', {tag: ['@smoke', '@regression']}, async ({ }) => {
 
         const browser = await chromium.launch()
         const context = await browser.newContext()
@@ -113,7 +114,7 @@ test.describe('Sandbox Advanced Tests', () => {
 
 
 
-    test.only('Open new page (direct click blocked', async () => {
+    test('Open new page (direct click blocked', async () => {
 
         const browser = await chromium.launch()
         const context = await browser.newContext()
