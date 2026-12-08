@@ -86,7 +86,7 @@ test.describe('API tests', async () => {
 
      test('PATCH Method', async ({ request }) => {
 
-        const response = await request.put('http://localhost:3000/products/8', {
+        const response = await request.patch('http://localhost:3000/products/8', {
             data: {
                 price: "Rs. 30000",
             }
